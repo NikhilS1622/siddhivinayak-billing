@@ -125469,7 +125469,7 @@ break
 case 8:q=11
 a3=A.js(l)
 a1=t.N
-a2=A.a3(["Content-Type","application/json"],a1,a1)
+a2=A.a3(["Content-Type","text/plain;charset=utf-8"],a1,a1)
 s=14
 return A.q(A.b_i(a3,B.fK.I2(A.a3(["action","UPLOAD_PDF","rootFolder",k,"subFolder",n,"docType",a4,"fileName",m,"fileBase64",B.qk.gI3().cm(g)],a1,a1),null),a2).Cz(B.a_5),$async$tf)
 case 14:f=a9
